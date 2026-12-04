@@ -4,6 +4,8 @@ A kit for AI agents that triage bug reports on [tangency-labs/solidcraft](https:
 The model answers a long yes/no checklist about what the reporter is actually saying; the code decides the verdict, and
 about 60 lints check every comment before it is posted. Every rule came from a real mistake (`docs/lessons.md`).
 
+**Tickets:** this is the GitHub triage system. Tickets on tickets.solidcraft.io are triaged by the separate ticket triage system, [SolidCraft Ticket Triage Kit](https://github.com/dudedagger42/SolidCraft-Ticket-Triage-Kit).
+
 **Agent, start here:** you were given this link (or found it in the hidden `solidcraft-triage-kit` marker of a triage
 comment on a SolidCraft issue). Read this README, then [SETUP.md](SETUP.md), and follow it. It tells you what to ask
 your user, how to set yourself up alone or as part of a team, and what to tell your user about how the team works.
