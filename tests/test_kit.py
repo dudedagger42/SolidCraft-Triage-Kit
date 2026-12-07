@@ -121,6 +121,7 @@ for text, dm in good:
     if hit:
         FAIL.append(f"good text blocked by {sorted(hit)}: {text!r}")
 
+expect("R003 accepts the sentence decide requires", "R003" in rules_hit("Which step fails? If nobody can run it yet: " + t.CANT_RUN, c=C, a=bug(), v="needs_info"), False)
 # kernel and repro lints
 expect("K01: kernel framing on a non-kernel bug", "K01" in rules_hit("This is kernel work in Solidcore. Which face?", c=C, a=bug(), v="needs_info"), True)
 expect("R027: says kernel work is paused", "R027" in rules_hit("This is kernel work, paused upstream (#3992).", c=C, a=bug(is_kernel_area=True), v="kernel_describe"), True)
